@@ -52,7 +52,7 @@
     {
       "name": "데일리",
       "enabled": true,
-      "image": "/media/holiday-present-blue-.webp",
+      "image": "/media/목업이미지-2-.jpg",
       "alt": "캘리엠 메인 이미지 2",
       "text": {
         "heading": "Daily Goods",
@@ -62,9 +62,9 @@
       "mobileImageMode": "shared",
       "framing": {
         "desktop": {
-          "x": 12,
-          "y": 51,
-          "zoom": 1.3
+          "x": 0,
+          "y": 63,
+          "zoom": 1
         },
         "overlay": {
           "mode": "gradient",
@@ -72,9 +72,9 @@
           "opacity": 36
         },
         "mobile": {
-          "x": 35,
-          "y": 13,
-          "zoom": 1.25
+          "x": 84,
+          "y": 49,
+          "zoom": 1.1
         }
       }
     },
