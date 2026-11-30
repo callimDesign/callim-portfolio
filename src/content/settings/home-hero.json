@@ -52,7 +52,7 @@
     {
       "name": "데일리",
       "enabled": true,
-      "image": "/media/holiday-present-blue-.webp",
+      "image": "/media/목업이미지-2-.jpg",
       "alt": "캘리엠 메인 이미지 2",
       "text": {
         "heading": "Daily Goods",
@@ -62,9 +62,9 @@
       "mobileImageMode": "shared",
       "framing": {
         "desktop": {
-          "x": 12,
-          "y": 51,
-          "zoom": 1.3
+          "x": 0,
+          "y": 63,
+          "zoom": 1
         },
         "overlay": {
           "mode": "gradient",
@@ -72,16 +72,16 @@
           "opacity": 36
         },
         "mobile": {
-          "x": 35,
-          "y": 13,
-          "zoom": 1.25
+          "x": 84,
+          "y": 92,
+          "zoom": 1.1
         }
       }
     },
     {
       "name": "브랜딩·패키지",
       "enabled": true,
-      "image": "/media/따뜻한-크리스마스-페이퍼-플랫레이.webp",
+      "image": "/media/브랜딩-패키지.png",
       "alt": "캘리엠 메인 이미지 3",
       "text": {
         "heading": "Brand Identity & Packaging",
@@ -91,8 +91,8 @@
       "mobileImageMode": "shared",
       "framing": {
         "mobile": {
-          "x": 69,
-          "y": 53,
+          "x": 43,
+          "y": 58,
           "zoom": 1
         },
         "overlay": {
@@ -105,7 +105,7 @@
     {
       "name": "프로젝트",
       "enabled": true,
-      "image": "/media/main-hero/IMG_MAIN_NEW_03.jpg",
+      "image": "/media/디자인-프로젝트.webp",
       "alt": "캘리엠 메인 이미지 4",
       "text": {
         "heading": "Design Projects",
