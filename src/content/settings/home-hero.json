@@ -67,9 +67,9 @@
           "zoom": 1
         },
         "overlay": {
-          "mode": "gradient",
-          "direction": "left",
-          "opacity": 36
+          "mode": "solid",
+          "direction": "top",
+          "opacity": 18
         },
         "mobile": {
           "x": 84,
@@ -96,7 +96,7 @@
           "zoom": 1
         },
         "overlay": {
-          "mode": "gradient",
+          "mode": "solid",
           "direction": "bottom",
           "opacity": 19
         }
@@ -120,9 +120,9 @@
           "zoom": 1.15
         },
         "overlay": {
-          "mode": "gradient",
+          "mode": "solid",
           "direction": "left",
-          "opacity": 26
+          "opacity": 20
         }
       }
     }
